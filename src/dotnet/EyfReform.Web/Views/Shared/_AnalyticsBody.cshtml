@@ -1,0 +1,18 @@
+@inject Microsoft.Extensions.Options.IOptions<EyfReform.Web.Options.SiteOptions> SiteOptions
+
+@{
+    var site = SiteOptions.Value;
+    var trackingId = site.TrackingId;
+    var jsUrl = site.JsUrl;
+    if (string.IsNullOrWhiteSpace(jsUrl) && !string.IsNullOrWhiteSpace(trackingId))
+    {
+        jsUrl = "https://www.googletagmanager.com/gtag/js?id=" + trackingId;
+    }
+}
+
+@if (!string.IsNullOrWhiteSpace(jsUrl))
+{
+    <noscript>
+        <iframe class="visually-hidden" aria-hidden="true" src="@jsUrl" height="0" width="0"></iframe>
+    </noscript>
+}

@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -e
+
+docker compose \
+  -f docker-compose.dotnet.dev.yml \
+  --project-name reform-dotnet \
+  up --build app

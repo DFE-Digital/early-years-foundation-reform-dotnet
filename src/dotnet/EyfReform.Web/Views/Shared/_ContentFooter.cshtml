@@ -1,0 +1,22 @@
+@model EyfReform.Web.Models.PageViewModel
+
+@if (!string.IsNullOrWhiteSpace(Model.ContentFooter.Title))
+{
+    <section class="content-block cta-banner">
+        <div>
+            <h2>@Model.ContentFooter.Title</h2>
+            @if (!string.IsNullOrWhiteSpace(Model.ContentFooter.Body))
+            {
+                @Html.Raw(MarkdownRenderer.ToHtml(Model.ContentFooter.Body))
+            }
+            @if (!string.IsNullOrWhiteSpace(Model.ContentFooter.LinkToText))
+            {
+                <p><a href="@Model.ContentFooter.LinkTo">@Model.ContentFooter.LinkToText</a></p>
+            }
+        </div>
+        @if (Model.ContentFooter.Image is not null && !string.IsNullOrWhiteSpace(Model.ContentFooter.Image.Url))
+        {
+            <img src="@Model.ContentFooter.Image.Url" alt="@Model.ContentFooter.Image.Description" title="@Model.ContentFooter.Image.Title" class="content-footer-image" />
+        }
+    </section>
+}

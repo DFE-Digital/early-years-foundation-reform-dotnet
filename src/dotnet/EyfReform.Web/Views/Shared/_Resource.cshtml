@@ -1,0 +1,9 @@
+@model EyfReform.Web.Models.ResourceContent
+
+<li>
+    <p><a href="@Model.LinkTo">@Model.LinkToText</a></p>
+    @if (!string.IsNullOrWhiteSpace(Model.Body))
+    {
+        <p>@Model.Body</p>
+    }
+</li>

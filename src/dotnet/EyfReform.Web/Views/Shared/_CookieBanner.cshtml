@@ -1,0 +1,26 @@
+@{
+    var consentCookie = Context.Request.Cookies["track_analytics_v2"];
+    var currentPath = Context.Request.Path.HasValue ? Context.Request.Path.Value : "/";
+}
+
+@if (string.IsNullOrWhiteSpace(consentCookie))
+{
+    <section class="cookie-banner govuk-cookie-banner" role="region" aria-label="Cookie banner">
+        <h2 class="govuk-cookie-banner__heading">Cookies on Help for early years providers</h2>
+        <p class="govuk-body">We use some essential cookies to make this service work.</p>
+        <p class="govuk-body">We would also like to use analytics cookies so we can understand how you use the service and make improvements.</p>
+        <div class="cookie-actions govuk-cookie-banner__actions">
+            <form method="post" action="/settings">
+                <input type="hidden" name="track_analytics" value="Yes" />
+                <input type="hidden" name="return_url" value="@currentPath" />
+                <button type="submit" class="govuk-button">Accept analytics cookies</button>
+            </form>
+            <form method="post" action="/settings">
+                <input type="hidden" name="track_analytics" value="No" />
+                <input type="hidden" name="return_url" value="@currentPath" />
+                <button type="submit" class="govuk-button">Reject analytics cookies</button>
+            </form>
+            <a href="/cookie-policy" class="govuk-link">View cookies</a>
+        </div>
+    </section>
+}

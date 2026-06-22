@@ -1,0 +1,25 @@
+@model EyfReform.Web.Models.PageViewModel
+
+@if (Model.Page.Pages.Count > 0)
+{
+    <section class="card-grid">
+        @foreach (var card in Model.Page.Pages)
+        {
+            var cardPath = string.Equals(card.Slug, Model.Section, StringComparison.OrdinalIgnoreCase)
+                ? $"/{card.Slug}"
+                : $"/{Model.Section}/{card.Slug}";
+
+            <article class="card-item">
+                <h3><a href="@cardPath">@card.Title</a></h3>
+                @if (!string.IsNullOrWhiteSpace(card.MetaDescription))
+                {
+                    <p>@card.MetaDescription</p>
+                }
+                else if (!string.IsNullOrWhiteSpace(card.HeroDescription))
+                {
+                    <p>@card.HeroDescription</p>
+                }
+            </article>
+        }
+    </section>
+}

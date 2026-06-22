@@ -1,0 +1,27 @@
+﻿@model EyfReform.Web.Models.PageViewModel
+@{
+    ViewData["Title"] = Model.Page.Title;
+}
+
+<section class="hero">
+    <h1>@(string.IsNullOrWhiteSpace(Model.Page.HeroTitle) ? Model.Page.Title : Model.Page.HeroTitle)</h1>
+    @if (!string.IsNullOrWhiteSpace(Model.Page.HeroDescription))
+    {
+        <p>@Model.Page.HeroDescription</p>
+    }
+</section>
+
+@if (!string.IsNullOrWhiteSpace(Model.IntroductionHtml))
+{
+    <section class="content-block">@Html.Raw(Model.IntroductionHtml)</section>
+}
+
+<section class="content-block">@Html.Raw(Model.BodyHtml)</section>
+
+@if (Model.HasChildren)
+{
+    @await Html.PartialAsync("~/Views/Pages/_Cards.cshtml", Model)
+}
+
+@await Html.PartialAsync("~/Views/Shared/_Ctas.cshtml", Model)
+@await Html.PartialAsync("~/Views/Shared/_OtherResources.cshtml", Model)

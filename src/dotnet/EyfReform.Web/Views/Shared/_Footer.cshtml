@@ -1,0 +1,18 @@
+@model EyfReform.Web.Models.PageContent?
+@inject Microsoft.Extensions.Options.IOptions<EyfReform.Web.Options.SiteOptions> SiteOptions
+
+@{
+    var site = SiteOptions.Value;
+    var footerLinks = Model?.Pages ?? [];
+}
+
+<footer class="site-footer govuk-footer" role="contentinfo">
+    <ul class="footer-links govuk-footer__list">
+        <li class="govuk-footer__list-item"><a class="govuk-footer__link" href="@site.FeedbackUrl">Feedback</a></li>
+        <li class="govuk-footer__list-item"><a class="govuk-footer__link" href="@site.PrivacyPolicyUrl">Privacy policy</a></li>
+        @foreach (var item in footerLinks)
+        {
+            <li class="govuk-footer__list-item"><a class="govuk-footer__link" href="/@item.Slug">@item.Title</a></li>
+        }
+    </ul>
+</footer>

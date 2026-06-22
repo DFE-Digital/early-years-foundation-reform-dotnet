@@ -1,0 +1,14 @@
+services:
+  app:
+    container_name: reform_dotnet_test
+    build:
+      context: ../..
+      dockerfile: src/dotnet/Dockerfile
+      target: test
+    image: reform-dotnet:test
+    command: dotnet test src/dotnet/EyfReform.Web.Tests/EyfReform.Web.Tests.csproj
+    working_dir: /workspace
+    volumes:
+      - ../..:/workspace
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Testing

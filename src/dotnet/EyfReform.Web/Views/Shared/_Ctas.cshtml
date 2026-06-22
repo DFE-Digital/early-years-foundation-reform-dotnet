@@ -1,0 +1,21 @@
+@model EyfReform.Web.Models.PageViewModel
+
+<section class="cta-row">
+    <article class="cta-block">
+        <h3>@Model.Signup.Title</h3>
+        <p>@Model.Signup.Body</p>
+        @if (!string.IsNullOrWhiteSpace(Model.Signup.LinkToText))
+        {
+            <a href="@Model.Signup.LinkTo" target="_blank" rel="noreferrer">@Model.Signup.LinkToText</a>
+        }
+    </article>
+
+    <article class="cta-block">
+        <h3>@Model.Feedback.Title</h3>
+        <p>@Model.Feedback.Body</p>
+        @if (!string.IsNullOrWhiteSpace(Model.Feedback.LinkToText))
+        {
+            <a href="@Model.Feedback.LinkTo" target="_blank" rel="noreferrer">@Model.Feedback.LinkToText</a>
+        }
+    </article>
+</section>

@@ -1,0 +1,29 @@
+@model EyfReform.Web.Models.PageContent?
+@inject Microsoft.Extensions.Options.IOptions<EyfReform.Web.Options.SiteOptions> SiteOptions
+
+@{
+    var serviceName = SiteOptions.Value.ServiceName;
+    var navItems = Model?.Pages ?? [];
+}
+
+<header class="service-header govuk-super-navigation-header">
+    <div class="service-header-top govuk-super-navigation-header__container govuk-clearfix">
+        <a class="service-brand govuk-header__link govuk-header__link--homepage" href="/">Department for Education</a>
+    </div>
+    <div class="service-header-nav govuk-service-navigation__container">
+        <span class="service-name govuk-service-navigation__service-name"><a class="govuk-service-navigation__link" href="/">@serviceName</a></span>
+        @if (navItems.Count > 0)
+        {
+            <nav aria-label="Primary navigation" class="govuk-service-navigation__wrapper">
+                <ul class="govuk-service-navigation__list">
+                    <li class="govuk-service-navigation__item"><a class="govuk-service-navigation__link" href="/">Home</a></li>
+                    @foreach (var item in navItems)
+                    {
+                        var href = "/" + item.Slug;
+                        <li class="govuk-service-navigation__item"><a class="govuk-service-navigation__link" href="@href">@item.Title</a></li>
+                    }
+                </ul>
+            </nav>
+        }
+    </div>
+</header>

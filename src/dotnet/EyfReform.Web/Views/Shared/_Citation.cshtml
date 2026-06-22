@@ -1,0 +1,26 @@
+@model EyfReform.Web.Models.PageViewModel
+
+@{
+    var published = Model.Page.ReleasedAt ?? Model.Page.CreatedAt;
+    var updated = Model.Page.UpdatedAt;
+}
+
+@if (published is not null || updated is not null)
+{
+    <section class="content-block citation">
+        <dl>
+            <dt>From</dt>
+            <dd><a href="https://www.gov.uk/government/organisations/department-for-education">Department for Education</a></dd>
+            @if (published is not null)
+            {
+                <dt>Published</dt>
+                <dd>@published.Value.ToString("d MMMM yyyy")</dd>
+            }
+            @if (updated is not null)
+            {
+                <dt>Updated</dt>
+                <dd>@updated.Value.ToString("d MMMM yyyy")</dd>
+            }
+        </dl>
+    </section>
+}

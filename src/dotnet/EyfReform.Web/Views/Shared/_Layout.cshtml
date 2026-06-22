@@ -1,0 +1,319 @@
+﻿@inject EyfReform.Web.Services.ICmsContentService CmsContentService
+@{
+    var homePage = await CmsContentService.GetPageBySlugAsync("home");
+    var footerPage = await CmsContentService.GetPageBySlugAsync("footer");
+    var cookieMessage = TempData["CookieMessage"] as string;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Help for early years providers (.NET)</title>
+    @await Html.PartialAsync("_AnalyticsHeader")
+    <style>
+        :root {
+            --bg: #f6f8fb;
+            --surface: #ffffff;
+            --text: #1f2937;
+            --muted: #4b5563;
+            --brand: #003a69;
+            --line: #d1d5db;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", "Noto Sans", sans-serif;
+            color: var(--text);
+            background: linear-gradient(160deg, #eef4fa 0%, #f8fafc 40%, #f3f4f6 100%);
+        }
+
+        header, main, footer {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 1rem 1.25rem;
+        }
+
+        .service-header {
+            border-bottom: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .service-header-top,
+        .service-header-nav {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0.65rem 1.25rem;
+        }
+
+        .service-brand,
+        .service-name a {
+            color: var(--brand);
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .service-header-nav {
+            display: flex;
+            gap: 1rem;
+            justify-content: space-between;
+            align-items: center;
+            border-top: 1px solid var(--line);
+        }
+
+        .service-header-nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        .service-header-nav a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+
+        .cookie-banner {
+            max-width: 960px;
+            margin: 0.75rem auto;
+            padding: 1rem 1.25rem;
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: #eef5ff;
+        }
+
+        .cookie-actions {
+            display: flex;
+            gap: 0.6rem;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .cookie-actions form {
+            margin: 0;
+        }
+
+        .cookie-actions button {
+            border: 0;
+            border-radius: 6px;
+            padding: 0.45rem 0.65rem;
+            background: var(--brand);
+            color: #fff;
+            cursor: pointer;
+        }
+
+        .flash-banner {
+            max-width: 960px;
+            margin: 0.75rem auto;
+            padding: 0.75rem 1.25rem;
+            border-left: 4px solid #00703c;
+            background: #f3fbf6;
+        }
+
+        .visually-hidden {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            border: 0;
+        }
+
+        .site-footer {
+            max-width: 960px;
+            margin: 2rem auto 0;
+            padding: 1rem 1.25rem;
+            color: var(--muted);
+            border-top: 1px solid var(--line);
+            background: var(--surface);
+        }
+
+        .footer-links {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 0.5rem;
+        }
+
+        .footer-links a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+
+        .site-header h1 {
+            margin: 0;
+            font-size: 1.125rem;
+        }
+
+        .hero {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 1.2rem;
+            margin: 1rem 0;
+        }
+
+        .hero h1 {
+            margin-top: 0;
+            color: var(--brand);
+        }
+
+        .content-block {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            padding: 1.1rem;
+            margin: 0.8rem 0;
+            line-height: 1.6;
+        }
+
+        .breadcrumbs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        .breadcrumbs a {
+            color: var(--brand);
+            text-decoration: none;
+        }
+
+        .card-grid {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            margin: 1rem 0;
+        }
+
+        .card-item {
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 1rem;
+        }
+
+        .card-item h3 {
+            margin-top: 0;
+        }
+
+        .side-layout {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 1rem;
+        }
+
+        .side-menu {
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 1rem;
+            height: fit-content;
+            position: sticky;
+            top: 1rem;
+        }
+
+        .side-menu ul {
+            margin: 0;
+            padding-left: 1rem;
+        }
+
+        .cta-row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .cta-block {
+            border: 1px solid var(--line);
+            border-radius: 12px;
+            background: var(--surface);
+            padding: 1rem;
+        }
+
+        .resource-list {
+            margin: 0;
+            padding-left: 1.2rem;
+        }
+
+        .cta-banner {
+            display: grid;
+            grid-template-columns: 1fr 200px;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .content-footer-image {
+            width: 100%;
+            border-radius: 8px;
+            object-fit: cover;
+        }
+
+        .citation dl {
+            margin: 0;
+            display: grid;
+            grid-template-columns: max-content 1fr;
+            gap: 0.25rem 0.75rem;
+        }
+
+        .citation dt {
+            font-weight: 700;
+        }
+
+        @@media (max-width: 640px) {
+            header, main, footer {
+                padding: 0.85rem;
+            }
+
+            .service-header-top,
+            .service-header-nav,
+            .cookie-banner,
+            .flash-banner {
+                padding: 0.85rem;
+            }
+
+            .service-header-nav {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .side-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .side-menu {
+                position: static;
+            }
+
+            .cta-banner {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    @await Html.PartialAsync("_AnalyticsBody")
+    @await Html.PartialAsync("_CookieBanner")
+    @if (!string.IsNullOrWhiteSpace(cookieMessage))
+    {
+        <section class="flash-banner" role="status">@cookieMessage</section>
+    }
+    @await Html.PartialAsync("_Header", homePage)
+
+    <main id="main-content" role="main">
+        @RenderBody()
+    </main>
+
+    @await Html.PartialAsync("_Footer", footerPage)
+</body>
+</html>

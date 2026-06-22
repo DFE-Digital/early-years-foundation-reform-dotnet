@@ -1,0 +1,5 @@
+services:
+  app:
+    extends:
+      file: src/dotnet/docker-compose.dev.yml
+      service: app

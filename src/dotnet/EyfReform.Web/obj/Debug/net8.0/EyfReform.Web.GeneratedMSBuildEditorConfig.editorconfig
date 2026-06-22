@@ -1,0 +1,123 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = EyfReform.Web
+build_property.RootNamespace = EyfReform.Web
+build_property.ProjectDir = /Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web
+build_property._RazorSourceGeneratorDebug = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Errors/InternalServerError.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL0ludGVybmFsU2VydmVyRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Errors/NotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL05vdEZvdW5kLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Errors/ServiceUnavailable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL1NlcnZpY2VVbmF2YWlsYWJsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Errors/UnprocessableEntity.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvRXJyb3JzL1VucHJvY2Vzc2FibGVFbnRpdHkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9JbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvSG9tZS9Qcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Pages/Show.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGFnZXMvU2hvdy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Pages/_Cards.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvUGFnZXMvX0NhcmRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL0Vycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_AnalyticsBody.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19BbmFseXRpY3NCb2R5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_AnalyticsHeader.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19BbmFseXRpY3NIZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_BackToTop.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19CYWNrVG9Ub3AuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Citation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19DaXRhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_ContentFooter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Db250ZW50Rm9vdGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Contents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Db250ZW50cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_CookieBanner.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Db29raWVCYW5uZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Ctas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19DdGFzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Footer.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19Gb290ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Header.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19IZWFkZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_OtherResources.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19PdGhlclJlc291cmNlcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Print.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19QcmludC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Resource.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19SZXNvdXJjZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3MvU2hhcmVkL19MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-r45ynhow60

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "YuBuCQqeuUxsIpAbiwQ68dxXj9lRbgjB7B6ZtkVmCfeI9f8q5Vu6k9Az6GmPMaHpUi02pe8GDCRQdoSUhHN97A==",
+  "success": true,
+  "projectFilePath": "/Users/dfeetenby/git/early-years-foundation-reform/src/dotnet/EyfReform.Web/EyfReform.Web.csproj",
+  "expectedPackageFiles": [
+    "/Users/dfeetenby/.nuget/packages/markdig/0.37.0/markdig.0.37.0.nupkg.sha512",
+    "/Users/dfeetenby/.nuget/packages/yamldotnet/16.3.0/yamldotnet.16.3.0.nupkg.sha512"
+  ],
+  "logs": []
+}

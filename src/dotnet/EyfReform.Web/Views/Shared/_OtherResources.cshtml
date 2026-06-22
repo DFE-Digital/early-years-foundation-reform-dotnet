@@ -1,0 +1,15 @@
+@model EyfReform.Web.Models.PageViewModel
+
+@if (Model.OtherUsefulResources.Resources.Count > 0)
+{
+    <section class="content-block">
+        <h2>@Model.OtherUsefulResources.Title</h2>
+        <p>@Model.OtherUsefulResources.Body</p>
+        <ul class="resource-list">
+            @foreach (var resource in Model.OtherUsefulResources.Resources)
+            {
+                @await Html.PartialAsync("~/Views/Shared/_Resource.cshtml", resource)
+            }
+        </ul>
+    </section>
+}

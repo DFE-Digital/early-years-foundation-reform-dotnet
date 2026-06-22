@@ -1,0 +1,14 @@
+@model EyfReform.Web.Models.PageViewModel
+
+@if (Model.Page.ContentList.Count > 0)
+{
+    <section class="content-block">
+        <h3>Contents on this page</h3>
+        <ul>
+            @foreach (var item in Model.Page.ContentList)
+            {
+                <li>@item</li>
+            }
+        </ul>
+    </section>
+}

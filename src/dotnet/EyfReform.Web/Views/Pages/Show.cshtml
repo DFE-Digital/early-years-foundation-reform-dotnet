@@ -1,0 +1,78 @@
+@model EyfReform.Web.Models.PageViewModel
+@{
+    ViewData["Title"] = Model.Page.Title;
+}
+
+<div id="top"></div>
+
+<nav aria-label="Breadcrumb" class="breadcrumbs">
+    @foreach (var crumb in Model.Breadcrumbs)
+    {
+        <a href="@crumb.Value">@crumb.Key</a>
+    }
+</nav>
+
+<header class="hero">
+    <h1>@(string.IsNullOrWhiteSpace(Model.Page.HeroTitle) ? Model.Page.Title : Model.Page.HeroTitle)</h1>
+    @if (!string.IsNullOrWhiteSpace(Model.Page.HeroDescription))
+    {
+        <p>@Model.Page.HeroDescription</p>
+    }
+</header>
+
+@if (Model.IsSideNavigation)
+{
+    <div class="side-layout">
+        <aside class="side-menu">
+            <h2>@Model.Page.Title</h2>
+            <ul>
+                @foreach (var child in Model.Page.Pages)
+                {
+                    var childPath = $"/{Model.Section}/{child.Slug}";
+                    <li><a href="@childPath">@child.Title</a></li>
+                }
+            </ul>
+        </aside>
+        <section>
+            @if (!string.IsNullOrWhiteSpace(Model.IntroductionHtml))
+            {
+                <section class="content-block">@Html.Raw(Model.IntroductionHtml)</section>
+            }
+
+            @if (Model.Page.ContentList.Count > 0)
+            {
+                @await Html.PartialAsync("~/Views/Shared/_Contents.cshtml", Model)
+                @await Html.PartialAsync("~/Views/Shared/_Print.cshtml")
+            }
+
+            <section class="content-block">@Html.Raw(Model.BodyHtml)</section>
+            @await Html.PartialAsync("~/Views/Shared/_Citation.cshtml", Model)
+
+            @if (Model.Page.ContentList.Count > 0)
+            {
+                @await Html.PartialAsync("~/Views/Shared/_BackToTop.cshtml")
+                @await Html.PartialAsync("~/Views/Shared/_Print.cshtml")
+            }
+        </section>
+    </div>
+}
+else
+{
+    @if (!string.IsNullOrWhiteSpace(Model.IntroductionHtml))
+    {
+        <section class="content-block">@Html.Raw(Model.IntroductionHtml)</section>
+    }
+
+    @if (Model.IsCards || Model.HasChildren)
+    {
+        @await Html.PartialAsync("~/Views/Pages/_Cards.cshtml", Model)
+    }
+    else
+    {
+        <section class="content-block">@Html.Raw(Model.BodyHtml)</section>
+    }
+}
+
+@await Html.PartialAsync("~/Views/Shared/_Ctas.cshtml", Model)
+@await Html.PartialAsync("~/Views/Shared/_OtherResources.cshtml", Model)
+@await Html.PartialAsync("~/Views/Shared/_ContentFooter.cshtml", Model)

@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -e
+
+if [ "$#" -gt 0 ]; then
+  CMD=("$@")
+else
+  CMD=(dotnet test src/dotnet/EyfReform.Web.Tests/EyfReform.Web.Tests.csproj)
+fi
+
+docker compose \
+  -f docker-compose.dotnet.test.yml \
+  --project-name reform-dotnet \
+  run --rm app "${CMD[@]}"

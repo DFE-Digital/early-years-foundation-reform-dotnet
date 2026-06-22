@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/EyfReform.Web.props" />
+</Project>
